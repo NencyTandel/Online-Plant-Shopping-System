@@ -1,0 +1,389 @@
+/* =========================================
+   UPVAN - COMMON CSS
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f8f4;
+    color: #26352a;
+}
+
+/* =========================================
+   LOGIN PAGE
+   ========================================= */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.login-logo {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: #2e7d32;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+}
+
+.login-card h1 {
+    color: #2e7d32;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.login-subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.login-card h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* =========================================
+   FORM
+   ========================================= */
+
+.form-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #2e7d32;
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.1);
+}
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+
+.btn-login,
+.btn-primary {
+    width: 100%;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    background: #2e7d32;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover,
+.btn-primary:hover {
+    background: #1b5e20;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* =========================================
+   ALERT
+   ========================================= */
+
+.alert {
+    padding: 12px 15px;
+    border-radius: 7px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.alert.error {
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef9a9a;
+}
+
+.alert.success {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #a5d6a7;
+}
+
+/* =========================================
+   LOGIN FOOTER
+   ========================================= */
+
+.login-footer {
+    margin-top: 22px;
+    font-size: 14px;
+    color: #777;
+}
+
+.login-footer a {
+    color: #2e7d32;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   COMMON HEADER
+   ========================================= */
+
+.header {
+    background: #2e7d32;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+}
+
+/* =========================================
+   NAVIGATION
+   ========================================= */
+
+.navbar {
+    background: #1b5e20;
+    padding: 12px 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: #c8e6c9;
+}
+
+/* =========================================
+   MAIN CONTENT
+   ========================================= */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.page-title {
+    margin-bottom: 25px;
+    color: #2e7d32;
+}
+
+/* =========================================
+   DASHBOARD CARDS
+   ========================================= */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-card h3 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.dashboard-card p {
+    color: #666;
+}
+
+/* =========================================
+   TABLE
+   ========================================= */
+
+.table-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    overflow-x: auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background: #2e7d32;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:hover {
+    background: #f5faf5;
+}
+
+/* =========================================
+   PLANT CARDS
+   ========================================= */
+
+.plant-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.plant-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.plant-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.plant-info {
+    padding: 18px;
+}
+
+.plant-info h3 {
+    color: #2e7d32;
+    margin-bottom: 8px;
+}
+
+.plant-price {
+    font-weight: bold;
+    font-size: 18px;
+    margin: 10px 0;
+    color: #333;
+}
+
+/* =========================================
+   STATUS
+   ========================================= */
+
+.status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status.available,
+.status.active,
+.status.delivered {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.status.unavailable,
+.status.inactive,
+.status.cancelled {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.status.pending {
+    background: #fff8e1;
+    color: #f57f17;
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    .login-card {
+        padding: 25px;
+    }
+
+    .header {
+        padding: 15px;
+    }
+
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .navbar a {
+        display: inline-block;
+        margin-bottom: 8px;
+    }
+
+    .container {
+        width: 94%;
+    }
+}
